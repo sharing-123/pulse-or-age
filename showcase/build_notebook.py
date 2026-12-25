@@ -10,7 +10,7 @@ md, code = nbf.v4.new_markdown_cell, nbf.v4.new_code_cell
 
 def chapter(number, title, text, picture=None):
     show = f'\n\n<img src="{RAW}{picture}.webp" width="100%" alt="{title}">' if picture else ""
-    return md(f'<h2><font color="#c98a5c">{number}</font>&nbsp;&nbsp;{title}</h2>\n\n{text}{show}')
+    return md(f'## <font color="#c98a5c">{number}</font> &nbsp;{title}\n\n{text}{show}')
 
 
 cells = [
@@ -256,7 +256,7 @@ ax.text(45, -16, f"{sex}, {age} years, {heart_rate} beats/min, ECG age {ecg_age}
 plt.show()'''),
     chapter("X", "Check our homework", "The protocol, the scripts, the models and the results were hashed as they were made. The cell below hashes the files again and compares. The protocol was never deposited in a registry before the analysis, so the hashes show that nothing changed afterwards but cannot prove when they were written."),
     code('''!python -m pytest -q tests --color=no -p no:cacheprovider 2>&1 | tail -3'''),
-    md('''<h2><font color="#c98a5c">Sources</font></h2>
+    md('''## Sources
 
 ECG age and follow-up come from [CODE-15%](https://doi.org/10.5281/zenodo.4916206) and [SaMi-Trop](https://doi.org/10.5281/zenodo.4905618), both CC BY 4.0. The network is described by [Lima and colleagues, 2021](https://doi.org/10.1038/s41467-021-25351-7). The heart in the banner is from the [HuBMAP Human Reference Atlas](https://humanatlas.io/3d-reference-library), CC BY 4.0, recoloured and animated.
 
