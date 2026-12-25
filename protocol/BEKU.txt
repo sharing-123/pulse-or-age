@@ -1,0 +1,21 @@
+# BEKU protokol dan kode: 2026-12-25 13:41:09 +0700
+ac93bcf249f6cb57846d76460ad34ea0c8b80fad01abc0493a5eb57d45569fc7  PROTOKOL.md
+27f0ccf850f2de22d190203955cee84cd6d5f78024a65cba7236f15f4db5cbd9  skrip/03_ekstrak.py
+963cf59a31d8205cd30c8a3ad8417245a582c4d5ba6b20d65d71b9d83ee2d82b  skrip/04_latih.py
+edea883b3d9f16dc7b5681fb6faebfff53a64a43f78d41decb4833cc67be97bd  skrip/05_uji.py
+7668a4c8d143e3f69541f492376afd13f948898e9584a0f30b6a1d565dc4b8f1  skrip/06_validasi_denyut.py
+de7d67f5ccee100a8006e699bb0a6cfddb87c8bbd6793b22fae4811a0902f9af  skrip/07_samitrop.py
+4fa62c4a5313f93db8a775b79df3624636728fbe760a09230cc83ce8a796f9a7  skrip/data.py
+25d106c4722963b920e5dcd1886398a6806e4027fed2fc74869d5252d7312697  skrip/ekg.py
+02d18975362fdae8bf0ba602261251a6c6b6c89a58281ae25c7f7d04ccaf5db7  skrip/surv.py
+# model beku 2026-12-25 17:33:13
+1073ddac4057d98ad718379f9a31a0cc200318f0f685a0267799ba34799caa8a *hasil/model_beku.json
+# hasil internal 2026-12-25 17:34:51
+66609eab35bbeb6e95b29c792d8176b6a65a90da4a1d41f383add1868f1de3b5 *hasil/uji_internal.json
+# amandemen 1, sebelum hasil eksternal 2026-12-25 17:35:53
+035506e1882f5cb8853fd96bf94fe710f6ca529d62dfb1cb8628c4ce79771f90 *AMANDEMEN.md
+a33cb5431521f232d396e916bc16c19358cf10ac7b588004b038133f79fbd47e *skrip/07b_duplikat.py
+b9a10805f538f89dbcc13d7685dd32fc34fb09c040b5c0ae88451727e3a8ca34 *skrip/05b_sensitivitas.py
+# hasil eksternal 2026-12-25 17:36:20
+7efffaedac97478cb747f3aff648ab0c4b02de56bb8265157e2b531d42422e8d *hasil/uji_eksternal.json
+20b0c66d9afc13f45a442b9ec3c56578af393fa6f93329e9a008489741ce5a72 *hasil/uji_eksternal_toleransi.json

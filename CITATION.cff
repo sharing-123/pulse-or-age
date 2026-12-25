@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: Heart rate and AI-derived ECG age as predictors of all-cause mortality from the same electrocardiogram in two Brazilian cohorts
+type: software
+authors:
+  - family-names: Liastuti
+    given-names: Lies Dina
+    orcid: https://orcid.org/0000-0002-0489-3665
+  - family-names: Rafi
+    given-names: Muhammad Allam
+    orcid: https://orcid.org/0009-0000-3771-4486
+  - family-names: Suwana
+    given-names: Averina Geffanie
+    orcid: https://orcid.org/0000-0002-8514-7196
+repository-code: https://github.com/sharing-123/pulse-or-age
+url: https://sharing-123.github.io/pulse-or-age/
+license: MIT
+version: 1.0.0
+date-released: 2026-12-25
