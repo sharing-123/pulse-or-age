@@ -7,6 +7,8 @@
 <p align="center">
   <a href="https://sharing-123.github.io/pulse-or-age/"><img src="https://img.shields.io/badge/Walk_it-in_3D-ff5872?style=for-the-badge&labelColor=06070f" alt="Open the 3D walk"></a>
   <a href="https://colab.research.google.com/github/sharing-123/pulse-or-age/blob/main/pulse-or-age.ipynb"><img src="https://img.shields.io/badge/Open_in-Colab-d59a6c?style=for-the-badge&labelColor=06070f&logo=googlecolab&logoColor=d59a6c" alt="Open the notebook in Colab"></a>
+  <a href="https://pypi.org/project/pulse-or-age/"><img src="https://img.shields.io/pypi/v/pulse-or-age?style=for-the-badge&labelColor=06070f&color=ff5872&label=PyPI" alt="The package on PyPI"></a>
+  <a href="https://doi.org/10.5281/zenodo.25681369"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25681369-d59a6c?style=for-the-badge&labelColor=06070f" alt="The archive on Zenodo"></a>
   <a href="protocol"><img src="https://img.shields.io/badge/Protocol-locked-4a9fe0?style=for-the-badge&labelColor=06070f" alt="The locked protocol"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-4d5578?style=for-the-badge&labelColor=06070f" alt="MIT licence for the code"></a>
   <a href="data"><img src="https://img.shields.io/badge/Data-CC_BY_4.0-4d5578?style=for-the-badge&labelColor=06070f" alt="CC BY 4.0 for the data"></a>
@@ -80,7 +82,7 @@ The [last stop of the walk](https://sharing-123.github.io/pulse-or-age/) runs th
 
 The [notebook](https://colab.research.google.com/github/sharing-123/pulse-or-age/blob/main/pulse-or-age.ipynb) opens in Colab with every output already in place. It draws the figures, recomputes the C-indices and checks the hashes in about two minutes.
 
-On your own computer it takes four lines.
+The module alone comes with `pip install pulse-or-age`. The whole study, with its tests, takes four lines.
 
 ```bash
 git clone https://github.com/sharing-123/pulse-or-age
@@ -114,7 +116,7 @@ The protocol was locked with hashes before the test patients were scored, but it
 
 ## Cite
 
-Liastuti LD, Rafi MA, Suwana AG. *Heart rate and AI-derived ECG age as predictors of all-cause mortality from the same electrocardiogram in two Brazilian cohorts.* Manuscript, 2026. GitHub turns [CITATION.cff](CITATION.cff) into other formats.
+Liastuti LD, Rafi MA, Suwana AG. *Heart rate and AI-derived ECG age as predictors of all-cause mortality from the same electrocardiogram in two Brazilian cohorts.* Manuscript, 2026. The code and data are archived at [doi.org/10.5281/zenodo.25681369](https://doi.org/10.5281/zenodo.25681369). GitHub turns [CITATION.cff](CITATION.cff) into other formats.
 
 | Author | ORCID |
 |:--|:--|

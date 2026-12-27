@@ -35,11 +35,6 @@ include = ["/pulse_or_age.py", "/tests", "/data", "/results", "/protocol", "/ana
 content-type = "text/markdown"
 fragments = [{ path = "README.md" }]
 
-# The PyPI page leads with the install command.
-[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
-pattern = 'On your own computer it takes four lines\.'
-replacement = 'The module alone comes with `pip install pulse-or-age`. The whole study, with its tests, takes four lines.'
-
 # PyPI cannot serve the large animations or resolve paths inside the repository,
 # so its page gets still images and full addresses.
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
