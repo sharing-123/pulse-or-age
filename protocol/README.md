@@ -2,7 +2,7 @@
 
 `PROTOKOL.md` and `AMANDEMEN.md` are the original Indonesian documents. They stay as they were, because their hashes are listed in `BEKU.txt`. This page gives their content in English.
 
-It was not a preregistration. Nothing was deposited in a registry before the analysis. The plan was [registered on OSF](https://osf.io/kgq3f) on 26 December 2026, after the results were known. The hashes show that the files did not change afterwards, and they cannot prove the date on their own.
+It was not a preregistration. Nothing was deposited in a registry before the analysis. The plan was [registered on OSF](https://doi.org/10.17605/OSF.IO/KGQ3F) on 26 December 2026, after the results were known. The hashes show that the files did not change afterwards, and they cannot prove the date on their own.
 
 ## What was fixed before the test
 

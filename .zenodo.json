@@ -1,0 +1,18 @@
+{
+  "title": "Pulse or Age: heart rate and AI-derived ECG age as predictors of all-cause mortality in two Brazilian cohorts",
+  "upload_type": "software",
+  "description": "Code, locked protocol, stored results, a table of 57,116 patients and an interactive 3D presentation. The study compares heart rate with AI-derived ECG age as predictors of all-cause mortality from the same electrocardiogram in CODE-15% and SaMi-Trop. The code is under the MIT licence. The patient table derives from CODE-15% and SaMi-Trop and is under CC BY 4.0.",
+  "creators": [
+    {"name": "Liastuti, Lies Dina", "orcid": "0000-0002-0489-3665"},
+    {"name": "Rafi, Muhammad Allam", "orcid": "0009-0000-3771-4486"},
+    {"name": "Suwana, Averina Geffanie", "orcid": "0000-0002-8514-7196"}
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": ["electrocardiography", "heart rate", "ECG age", "mortality", "survival analysis", "Chagas cardiomyopathy", "reproducible research"],
+  "related_identifiers": [
+    {"identifier": "10.17605/OSF.IO/KGQ3F", "relation": "isDocumentedBy", "resource_type": "other"},
+    {"identifier": "10.5281/zenodo.4916206", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "10.5281/zenodo.4905618", "relation": "isDerivedFrom", "resource_type": "dataset"}
+  ]
+}

@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling", "hatch-fancy-pypi-readme"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pulse-or-age"
+version = "1.0.0"
+description = "Heart rate against ECG age as predictors of death, with the locked Cox models, a fast C-index and 57,116 patients to check them on"
+dynamic = ["readme"]
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Lies Dina Liastuti" }, { name = "Muhammad Allam Rafi" }, { name = "Averina Geffanie Suwana" }]
+keywords = ["ecg", "electrocardiography", "heart rate", "ecg age", "survival analysis", "cardiology", "reproducible research"]
+classifiers = [
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = ["numpy", "pandas", "scipy"]
+
+[project.urls]
+Homepage = "https://sharing-123.github.io/pulse-or-age/"
+Source = "https://github.com/sharing-123/pulse-or-age"
+Notebook = "https://colab.research.google.com/github/sharing-123/pulse-or-age/blob/main/pulse-or-age.ipynb"
+Registration = "https://doi.org/10.17605/OSF.IO/KGQ3F"
+
+[tool.hatch.build.targets.wheel]
+include = ["pulse_or_age.py"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/pulse_or_age.py", "/tests", "/data", "/results", "/protocol", "/analysis", "/README.md", "/LICENSE", "/CITATION.cff"]
+
+[tool.hatch.metadata.hooks.fancy-pypi-readme]
+content-type = "text/markdown"
+fragments = [{ path = "README.md" }]
+
+# The PyPI page leads with the install command.
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = 'On your own computer it takes four lines\.'
+replacement = 'The module alone comes with `pip install pulse-or-age`. The whole study, with its tests, takes four lines.'
+
+# PyPI cannot serve the large animations or resolve paths inside the repository,
+# so its page gets still images and full addresses.
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = 'assets/(\w+)\.webp'
+replacement = 'assets/pypi/\1.jpg'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(src|srcset)="(assets/[^"]+)"'
+replacement = '\1="https://raw.githubusercontent.com/sharing-123/pulse-or-age/main/\2"'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(href="|\]\()(?!https?:|#|mailto:)([^")]+)'
+replacement = '\1https://github.com/sharing-123/pulse-or-age/blob/main/\2'
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

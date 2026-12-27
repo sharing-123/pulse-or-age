@@ -110,7 +110,7 @@ poa.compare(test, "heart rate", "ECG age")  # both C-indices, the difference and
 
 ## What to keep in mind
 
-The protocol was locked with hashes before the test patients were scored, but it was not deposited in a registry before the analysis. It was [registered on OSF](https://osf.io/kgq3f) on 26 December 2026, after the results were known, so this is a retrospective registration and not a preregistration. The cohorts are Brazilian and the causes of death are unknown. Heart rate came from tracings of about ten seconds, and we had no information on drugs that slow the heart.
+The protocol was locked with hashes before the test patients were scored, but it was not deposited in a registry before the analysis. It was [registered on OSF](https://doi.org/10.17605/OSF.IO/KGQ3F) on 26 December 2026, after the results were known, so this is a retrospective registration and not a preregistration. The cohorts are Brazilian and the causes of death are unknown. Heart rate came from tracings of about ten seconds, and we had no information on drugs that slow the heart.
 
 ## Cite
 

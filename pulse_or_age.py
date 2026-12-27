@@ -12,7 +12,7 @@ import pandas as pd
 from scipy.signal import butter, find_peaks, sosfiltfilt
 
 HERE = Path(__file__).resolve().parent
-RAW = "https://raw.githubusercontent.com/sharing-123/pulse-or-age/main/"
+RAW = "https://raw.githubusercontent.com/sharing-123/pulse-or-age/v1.0.0/"
 MODELS = {"base": "M0", "heart rate": "M_HR", "ECG age": "M_AI", "both": "M_both"}
 
 
