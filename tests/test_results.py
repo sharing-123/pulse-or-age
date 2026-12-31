@@ -21,7 +21,6 @@ def test_c_index(which, stored, patients, deaths):
 
 
 def test_c_index_by_hand():
-    # Pairs that can be ordered are (1, 2), (1, 3) and (2, 3). The second patient ties with the third.
     assert poa.CIndex([1, 2, 3], [1, 1, 0], [5, 2, 2])() == pytest.approx(2.5 / 3)
 
 
@@ -44,7 +43,7 @@ def test_hashes():
         path = ROOT / names.get(name, name.replace("skrip/", "analysis/"))
         if path.exists():
             content = path.read_bytes()
-            if name == "AMANDEMEN.md":  # hashed when it held the first amendment, the second came later
+            if name == "AMANDEMEN.md":
                 content = b"".join(content.splitlines(True)[:6])
             assert hashlib.sha256(content).hexdigest() == digest, name
             seen += 1

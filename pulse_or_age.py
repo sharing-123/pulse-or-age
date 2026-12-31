@@ -98,7 +98,7 @@ class CIndex:
                 k -= k & -k
             return s
 
-        for i in range(self.n):  # everyone who outlived patient i is already in the tree
+        for i in range(self.n):
             while done < self.start[i]:
                 k = self.rank[done]
                 total += w[done]

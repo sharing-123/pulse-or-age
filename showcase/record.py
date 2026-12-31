@@ -35,7 +35,7 @@ def open_page(browser, width, height):
     page = browser.new_page(viewport={"width": width, "height": height})
     page.on("pageerror", lambda e: print("page error:", e, flush=True))
     page.on("console", lambda m: m.type == "error" and print("console:", m.text[:300], flush=True))
-    for attempt in range(3):  # three.js and the fonts come from a CDN
+    for attempt in range(3):
         page.goto(f"http://127.0.0.1:{PORT}/?capture", wait_until="commit")
         try:
             page.wait_for_function("window.ready", timeout=60_000)
@@ -132,7 +132,7 @@ if __name__ == "__main__":
             "chagas",
             "thousand",
         ]
-        with ThreadPoolExecutor(3) as pool:  # three browsers at a time
+        with ThreadPoolExecutor(3) as pool:
             codes = list(pool.map(lambda n: subprocess.call([sys.executable, __file__, n]), names))
         if any(codes):
             sys.exit("a recording failed")
